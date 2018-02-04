@@ -1,1 +1,1 @@
-Welcome to the londonafols.github.io wiki!
+Welcome to the LondonAFOLs wiki!
